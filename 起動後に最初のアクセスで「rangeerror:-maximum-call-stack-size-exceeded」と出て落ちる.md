@@ -19,7 +19,7 @@ $ node -v
 v0.10.24
 </pre>
 
-バージョン管理ツール n をインストールする
+バージョン管理ツール n をインストールする(参考:https://github.com/visionmedia/n)
 <pre>
 $ sudo npm install -g n
 </pre>
