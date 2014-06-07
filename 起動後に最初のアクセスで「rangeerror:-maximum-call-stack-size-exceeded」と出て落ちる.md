@@ -1,6 +1,8 @@
 ## 現象
 node のバージョンによって、DevHub起動後の最初のアクセスで以下のログを吐いて落ちる場合がある。
 
+(注)以下の現象は既にDevHubを修正済みなので、最新のバージョンでは発生しない
+
 <pre>
 (node) warning: Recursive process.nextTick detected. This will break in the next version of node. Please use setImmediate for recursive deferral.
 (node) warning: Recursive process.nextTick detected. This will break in the next version of node. Please use setImmediate for recursive deferral.
